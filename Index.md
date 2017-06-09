@@ -5,7 +5,8 @@
 ***
 
 * [Introduction](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/wiki/Introduction)
-* System and Software Requirement
+* [Software  Version Requirement](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/wiki/Version-Requirement)
+* [Hardware Requirement]()
 * Libraries used and their installation guide
 * Use of Libraries
 * Code and its Description
