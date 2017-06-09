@@ -1,0 +1,1 @@
+The below versions of basic softwares are used in our project-
