@@ -1,5 +1,5 @@
 ![IIT LOGO](http://www.sc.iitb.ac.in/~leena/images/logo/iitb.png)
-![Python](http://intellij.my/wp-content/uploads/opencv-python.png)
+![Python](https://www.python.org/static/opengraph-icon-200x200.png)
 
 
                            **Welcome to the 3D-SCANNER-IITB wiki!**
