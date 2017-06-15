@@ -1,3 +1,5 @@
+![IIT LOGO](http://www.iitb.ac.in/sites/all/themes/touchm/logo.png)
+![Python](http://python.fossee.in/static/website/images/pylogo.png)
 Welcome to the 3D-SCANNER-IITB wiki!
 
                            **Welcome to the 3D-SCANNER-IITB wiki!**
