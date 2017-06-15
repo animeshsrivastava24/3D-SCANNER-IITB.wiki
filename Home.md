@@ -1,4 +1,4 @@
-![IIT LOGO](http://www.iitb.ac.in/sites/all/themes/touchm/logo.png)
+![IIT LOGO](http://www.sc.iitb.ac.in/~leena/images/logo/iitb.png)
 ![Python](http://intellij.my/wp-content/uploads/opencv-python.png)
 
 
