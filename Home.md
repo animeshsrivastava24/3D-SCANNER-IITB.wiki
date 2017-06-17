@@ -1,3 +1,6 @@
+***Don't do any changes to WIKI ,  i have a index page for it***
+
+
 ![IIT LOGO](http://www.sc.iitb.ac.in/~leena/images/logo/iitb.png)
 ![Python](https://www.python.org/static/opengraph-icon-200x200.png)
 
