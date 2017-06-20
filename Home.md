@@ -1,4 +1,4 @@
-***Don't do any changes to WIKI ,  i have a index page for it***
+***Don't do any changes to WIKI , an index page i designed for it***
 
 
 ![IIT LOGO](http://www.sc.iitb.ac.in/~leena/images/logo/iitb.png)
