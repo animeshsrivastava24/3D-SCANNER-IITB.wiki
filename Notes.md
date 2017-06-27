@@ -1,2 +1,0 @@
-Contours can be explained simply as a curve joining all the continuous points (along the boundary), having same color or intensity. The contours are a useful tool for shape analysis and object detection and recognition.
-So if our object has a white color out of a black background , contour covers all points of the image, So before finding contours, apply threshold or canny edge detection.In Open CV, finding contours is like finding white object from black background. So remember, object to be found should be white and background should be black.
