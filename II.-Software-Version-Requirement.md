@@ -1,7 +1,7 @@
 The below versions of basic softwares version requirement-
   
   ### 2.1 Python 2.7
-      Python was chosen as the default language for writing all the programs throughout the project. The version used by the developers was 2.7.6
+      Python is chosen as the default language for writing all the programs throughout the project. The version used by the developers is 2.7.6
       
   ### 2.2 PyOpenGL 
       PyOpenGL is the most common cross platform Python binding to OpenGL and related APIs. The binding is created using the standard ctypes library, and is provided under an extremely liberal BSD-style Open-Source license.
@@ -12,11 +12,11 @@ The below versions of basic softwares version requirement-
       Src: http://opencv.org/
  
   ### 2.4 Numpy 
-      NumPy is the fundamental package for scientific computing with Python.Besides its obvious scientific uses, NumPy can also be used as an efficient multi-dimensional container of generic data. Arbitrary data-types can be defined. This allows NumPy to seamlessly and speedily integrate with a wide variety of databases.NumPy is licensed under the BSD license, enabling reuse with few restrictions.
+      NumPy is the fundamental package for scientific computing with Python.Besides its obvious scientific uses, NumPy can also be used as an efficient multi-dimensional container of generic data. This allows NumPy to seamlessly and speedily integrate with a wide variety of databases.NumPy is licensed under the BSD license, enabling reuse with few restrictions.
       Src: http://www.numpy.org/
       
   ### 2.5 Matplotlib
-      Matplotlib is a Python 2D plotting library which produces publication quality figures in a variety of hardcopy formats and interactive environments across platforms.
+      Matplotlib is a Python 2D/3D plotting library which produces publication quality figures in a variety of hard copy formats and interactive environments across platforms.
       Src: https://matplotlib.org/
       
   ### 2.6 Pygame 
@@ -25,11 +25,11 @@ The below versions of basic softwares version requirement-
       Src: https://www.pygame.org/news
       
   ### 2.7 Tkinter
-      Tkinter is Python's de-facto standard GUI (Graphical User Interface) package.It was used for creating the windows and the widgets.
+      Tkinter is Python's de-facto standard GUI (Graphical User Interface) package.It has been uses for creating all the interfaces and the widgets.
       Src: https://wiki.python.org/moin/TkInter
       
   ### 2.8 Python Imaging Library
-      The Python Imaging Library (PIL) adds image processing capabilities to your Python interpreter. This library supports many file formats, and provides powerful image processing and graphics capabilities. the version that was used is 1.1.7
+      The Python Imaging Library (PIL) adds image processing capabilities to the Python interpreter. This library supports many file formats, and provides powerful image processing and graphics capabilities. The version that is used is 1.1.7.
       Src: http://www.pythonware.com/products/pil/
       
   ### 2.9 Pyserial 
