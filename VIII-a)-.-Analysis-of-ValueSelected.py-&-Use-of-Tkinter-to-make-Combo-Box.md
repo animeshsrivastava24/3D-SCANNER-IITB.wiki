@@ -1,4 +1,4 @@
-# This Wiki Section is designed to explain the code in the file -[ValueSelected.py](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/ValueSelected.py)
+### This Wiki Section is designed to explain the code in the file -[ValueSelected.py](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/ValueSelected.py)
 ## Tkinter: Python GUI used to create windows
 Tkinter is used as the Python GUI toolkit in our code. Tk is an open source multiplatform widget toolkit that is used by many different languages for building GUI Program.Tkinter interface is implemented as a Python module which is just a wrapper around a C extension that uses Tcl/Tk libraries.
 **How to install Tkinter in Python?**
@@ -66,7 +66,5 @@ class ComboBox():
 		self.window1.mainloop()  #the window which was created is started
 
 		
-'''Part of the project 3D Scanner'''
-'''Developed by team SAAS'''
-'''Ekalavya 2017'''
-'''IIT Bombay'''
+***
+Explanation of the above given code is as under-
