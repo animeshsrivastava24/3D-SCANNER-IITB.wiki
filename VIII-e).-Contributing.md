@@ -7,21 +7,21 @@ A 3D scanner is a device that analyses a real-world object or environment to col
 You just need to know the Python GUI Programming.you can learn it from here 
 [PythonGUI](https://www.tutorialspoint.com/python/python_gui_programming.htm)
 ### 2.PyOpenGl
+ PyOpenGL is the most common cross platform Python binding to OpenGL and related APIs.To know more about it 
+[Pyopengl](http://pyopengl.sourceforge.net)
 
 ## 3D-SCANNER Design Decisions
-
 # How Can I Contribute?
 
     Reporting Bugs
     Suggesting Enhancements
     Your First Code Contribution
     Pull Requests
-
-#Styleguides
+# Styleguides
 
     Git Commit Messages
     Documentation Styleguide
 
-#Additional Notes
+# Additional Notes
 
     Issue and Pull Request Labels
