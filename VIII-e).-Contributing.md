@@ -7,8 +7,12 @@ A 3D scanner is a device that analyses a real-world object or environment to col
 You just need to know the Python GUI Programming.you can learn it from here 
 [PythonGUI](https://www.tutorialspoint.com/python/python_gui_programming.htm)
 ### 2.PyOpenGl
- PyOpenGL is the most common cross platform Python binding to OpenGL and related APIs.To know more about it 
+PyOpenGL is the most common cross platform Python binding to OpenGL and related APIs.To know more about it 
 [Pyopengl](http://pyopengl.sourceforge.net)
+### 3.OpenCV 3.2.0
+To start with OPenCV just read a documentation [OpenCV](http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_setup/py_intro/py_intro.html)
+### 4. Numpy 
+NumPy is the fundamental package for scientific computing with Python.Besides its obvious scientific uses, NumPy can also be used as an efficient multi-dimensional container of generic data. Arbitrary data-types can be defined. This allows NumPy to seamlessly and speedily integrate with a wide variety of databases.NumPy is licensed under the BSD license, enabling reuse with few restrictions. [Numpy](http://www.numpy.org)
 
 ## 3D-SCANNER Design Decisions
 # How Can I Contribute?
