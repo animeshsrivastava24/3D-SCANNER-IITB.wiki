@@ -28,4 +28,5 @@ Faces are polygons. After reading the vertices start reading the faces. Each fac
     4 3 7 4 0
 If you take a look at where the face list starts and you count to the end, then you should count 6. And the element faces also says 6 to confirm it.So total 8 vertices, 6 faces and each face is a square,so a cube.
 ***
-2.
+2.https://stackoverflow.com/questions/24635334/generated-corrupt-large-ply-file-how-to-find-the-error
+***
