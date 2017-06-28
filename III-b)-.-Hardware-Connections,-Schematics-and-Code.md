@@ -31,6 +31,7 @@ Detailed information can be found in documentation/pyserial.rst.
     pinMode(10,1);
     pinMode(11,1);
     Serial.begin(9600);//Serial Communicatoin at a Baud Rate 9600
+    myStepper.setSpeed(10);
     }
 
     void StepCount()
