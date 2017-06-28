@@ -1,9 +1,9 @@
 The hardware comprises of Arduino Uno R3, Lasers(Red,650nm), Stepper Motor, Compact disk and Ply boards. The Stepper Motor allows the platform in which the object to be scanned is placed to be rotated in desired steps and rpm. The laser setup facilitates frame capturing in required steps of rotation.
 The circuit diagram for the connection is given as under-
 ***
-1. [Breadboard Connection](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/SCHEMATICS/Breadboard.png)
-2. [PCB Connection](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/SCHEMATICS/PCB.png)
-3. [SCHEMATIC Connection](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/SCHEMATICS/SCHEMATIC.png)
+1. [Breadboard Connection](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/tree/master/FRITZING)
+2. [PCB Connection](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/tree/master/FRITZING)
+3. [SCHEMATIC Connection](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/tree/master/FRITZING)
 ***
 [Fritzing Image](http://fritzing.org/projects/scanner-3d)
 
