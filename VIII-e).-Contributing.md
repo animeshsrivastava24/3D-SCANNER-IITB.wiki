@@ -20,6 +20,8 @@ NumPy is the fundamental package for scientific computing with Python.Besides it
 matplotlib is a plotting library for the Python programming language and its numerical mathematics extension NumPy. It provides an object-oriented API for embedding plots into applications using general-purpose GUI toolkits like Tkinter, wxPython, Qt, or GTK+.To know more about it check [Matplotlib](https://pythonprogramming.net/matplotlib-python-3-basics-tutorial/)
 ### 6. Pygame
 Pygame is a cross-platform set of Python modules designed for writing video games. It includes computer graphics and sound libraries designed to be used with the Python programming language.Learn [Pygame](https://www.pygame.org/wiki/tutorials)
+### 7.Python Imaging Library
+Python Imaging Library (abbreviated as PIL) (in newer versions known as Pillow) is a free library for the Python programming language that adds support for opening, manipulating, and saving many different image file formats. It is available for Windows, Mac OS X and Linux. [PIL](http://effbot.org/imagingbook/pil-index.htm)
 
 ## 3D-SCANNER Design Decisions
 # How Can I Contribute?
