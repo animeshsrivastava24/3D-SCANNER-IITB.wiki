@@ -58,7 +58,7 @@ the w+ flag is used :+1:  Open for reading and writing.  The file is created if 
      s=[]
 Initialize an empty list, and we are going to create 8 lines in a .ply general file , so make it's 8 elements as 0
 ***
-     for i in range(8):
+     for i in range(9):
      s.append("0")
      #We have assumed X,Y,Z data from ourselves to show a creation
      X=[1,2,3,4]
@@ -71,7 +71,8 @@ Initialize an empty list, and we are going to create 8 lines in a .ply general f
      s[4]="property float32 y"
      s[5]="property float32 z"
      s[6]="element face 0"
-     s[7]="end_header"
+     s[7]="property list uint8 int32 vertex_indices"
+     s[8]="end_header"
 ***
     #Writing the format of a .ply file into "coord.ply" file 
     for i in range(len(s)):
