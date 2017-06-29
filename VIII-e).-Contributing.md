@@ -54,10 +54,10 @@ For more details follow this link: [beginner'sGuide](https://akrabat.com/the-beg
 
 ### Reporting Bugs
 Issues can be used to keep track of bugs, enhancements, or other requests.Any GitHub user can create an issue in a public repository where issues have not been disabled.
-    1.On GitHub, navigate to the main page of the repository.
-    2.Issues tab Under your repository name, click Issues.
-    3.New Issues buttonClick New issue.
-    4.A Sample issue Type a title and description for your issue.
+    #### 1.On GitHub, navigate to the main page of the repository.
+    #### 2.Issues tab Under your repository name, click Issues.
+    #### 3.New Issues buttonClick New issue.
+    #### 4.A Sample issue Type a title and description for your issue.
 If you're a project maintainer, you can assign the issue to someone, add it to a project board, associate it with a milestone, or apply a label.
 When you're finished, click Submit new issue.
 
