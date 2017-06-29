@@ -16,6 +16,10 @@ PyOpenGL is the most common cross platform Python binding to OpenGL and related 
 To start with OPenCV just read a documentation [OpenCV](http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_setup/py_intro/py_intro.html)
 ### 4. Numpy 
 NumPy is the fundamental package for scientific computing with Python.Besides its obvious scientific uses, NumPy can also be used as an efficient multi-dimensional container of generic data. Arbitrary data-types can be defined. This allows NumPy to seamlessly and speedily integrate with a wide variety of databases.NumPy is licensed under the BSD license, enabling reuse with few restrictions. [Numpy](http://www.numpy.org)
+### 5.Matplotlib 
+matplotlib is a plotting library for the Python programming language and its numerical mathematics extension NumPy. It provides an object-oriented API for embedding plots into applications using general-purpose GUI toolkits like Tkinter, wxPython, Qt, or GTK+.To know more about it check [Matplotlib](https://pythonprogramming.net/matplotlib-python-3-basics-tutorial/)
+### 6. Pygame
+Pygame is a cross-platform set of Python modules designed for writing video games. It includes computer graphics and sound libraries designed to be used with the Python programming language.Learn [Pygame](https://www.pygame.org/wiki/tutorials)
 
 ## 3D-SCANNER Design Decisions
 # How Can I Contribute?
