@@ -64,6 +64,19 @@ When you're finished, click Submit new issue.
 ### Suggesting Enhancements
 ### Your First Code Contribution
 ### Pull Requests
+***
+On GitHub, navigate to the main page of the repository.
+
+Branch dropdown menuIn the "Branch" menu, choose the branch that contains your commits.
+
+Pull Request buttonTo the right of the Branch menu, click New pull request.
+
+Drop-down menus for choosing the base and compare branchesUse the base branch dropdown menu to select the branch you'd like to merge your changes into, then use the compare branch drop-down menu to choose the topic branch you made your changes in.
+
+Pull request title and description fields Type a title and description for your pull request.
+Create pull request button Click Create pull request
+***
+For more help follow this link: [PullRequest](https://help.github.com/articles/creating-a-pull-request/)
 # Styleguides
 
     Git Commit Messages
