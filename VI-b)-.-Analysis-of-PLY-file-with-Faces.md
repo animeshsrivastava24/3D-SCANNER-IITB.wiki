@@ -24,17 +24,18 @@ https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.spatial.Delaun
 Figure is drawn and axis are defined
     path=raw_input("Enter the path of the file\n") #path for opening the file is asked to the user
 Open the ply file that has vertices and element face 0
+***
     X=[]
     Y=[]
     Z=[]
     StartIndex=0
+***
 3 empty list and StartIndex is initialized with value 0
 
     f=open(path,'r')
     lines=f.readlines()
     f.close()
-Open the files ,read them and then close
-    #coordinates of the point cloud vertices are extracted from the file
+Open the files ,read them and then close,coordinates of the point cloud vertices are extracted from the file
     for i in lines:
 	temp=i.split(' ')
 	if (temp[0]=='element'):
@@ -44,22 +45,26 @@ Open the files ,read them and then close
 			face=long(int(temp[2]))
 Now go through each line if it starts with element then it can be element vertices some_value or element face some_value,so split the value with white spaces and then store them as a list in temp,now if temp list elements has a string name 'element' then we check whether next element in temp list is vertices or face, if vertices then store the no. of vertices in vertices using vertices=long(int(temp[2])) else if it is face then store the no. of faces in face using face=long(int(temp[2]))
     print "The given file has %d number of vertices and %d number of faces" %(vertices,face)
-
     coordinates=[]
+***
 Make a empty list
     for i in range(len(lines)):
 	temp=lines[i]
+***
 Store each line again in temp buffer and search for the line end header that denotes end of the ply file header and after it the value of vertex and face begins.
-	if (temp=='end_header\n'):
+    if (temp=='end_header\n'):
+***
 As soon as we find it , store that line no. index in StartIndex and break
-		StartIndex=i+1
-		break
+    StartIndex=i+1
+    break
+***
 Now the total no. of vertices will be from line having index - StartIndex to StartIndex+vertices ( the total value of vertices is stored in the variable vertices)
+***
     for i in range(StartIndex,(StartIndex+vertices)):
-			coordinates.append(lines[i])
-Now coordinate was initialized now we append each line in the range in the coordinate list.
-#the coordinates are appended in the list X, Y, Z
-Now coordinate will contain X Y Z value split it and store it in X[] Y[] and Z[]
+    coordinates.append(lines[i])
+***
+Now coordinate was initialized now we append each line in the range in the coordinate list.The coordinates are appended in the list X, Y, Z .Now coordinate will contain X Y Z value split it and store it in X[] Y[] and Z[].
+***
     for i in coordinates:
 	point=i.split(' ')
 	X.append(float(point[0]))
