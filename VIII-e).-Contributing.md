@@ -1,3 +1,4 @@
+[Open-source project release checklist](http://radek.io/2015/11/23/release-checklist/)
 # What should I know before I get started?
 ## 3D-SCANNER and Packages
 ***
