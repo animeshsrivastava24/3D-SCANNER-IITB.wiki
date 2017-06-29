@@ -36,6 +36,7 @@ Open the ply file that has vertices and element face 0
     lines=f.readlines()
     f.close()
 Open the files ,read them and then close,coordinates of the point cloud vertices are extracted from the file
+   ***
     for i in lines:
 	temp=i.split(' ')
 	if (temp[0]=='element'):
@@ -43,7 +44,9 @@ Open the files ,read them and then close,coordinates of the point cloud vertices
 			vertices=long(int(temp[2]))
 		if (temp[1]=='face'):
 			face=long(int(temp[2]))
+***
 Now go through each line if it starts with element then it can be element vertices some_value or element face some_value,so split the value with white spaces and then store them as a list in temp,now if temp list elements has a string name 'element' then we check whether next element in temp list is vertices or face, if vertices then store the no. of vertices in vertices using vertices=long(int(temp[2])) else if it is face then store the no. of faces in face using face=long(int(temp[2]))
+***
     print "The given file has %d number of vertices and %d number of faces" %(vertices,face)
     coordinates=[]
 ***
@@ -52,9 +55,11 @@ Make a empty list
 	temp=lines[i]
 ***
 Store each line again in temp buffer and search for the line end header that denotes end of the ply file header and after it the value of vertex and face begins.
+***
     if (temp=='end_header\n'):
 ***
 As soon as we find it , store that line no. index in StartIndex and break
+***   
     StartIndex=i+1
     break
 ***
