@@ -50,7 +50,8 @@ Now go through each line if it starts with element then it can be element vertic
     print "The given file has %d number of vertices and %d number of faces" %(vertices,face)
     coordinates=[]
 ***
-Make a empty list
+Make a empty list named as coordinates
+***
     for i in range(len(lines)):
 	temp=lines[i]
 ***
@@ -82,7 +83,9 @@ Now coordinate was initialized now we append each line in the range in the coord
 #a window is created showing the scatter plot
     plt.show()
 
-
+***
+Now create a file named coord.ply using flag w+ and append all data now
+***
     f=open("coord.ply","w+")
     s=[]
     for i in range(9):
@@ -91,12 +94,18 @@ Now coordinate was initialized now we append each line in the range in the coord
 Y=[5,3,9,6]
 Z=[8,6,9,4]
 '''
-
+***
+Make numpy arrat for X Y and Z co-ordinates
+***
     u=np.array(X)
     v=np.array(Y)
     z=np.array(Z)
+***
+A useful link - https://stackoverflow.com/questions/39741163/delaunay-triangulation-of-point-cloud
+***
     tri = Delaunay(np.array([u,v]).T)
     num=len(tri.simplices)
+***
     s[0]="ply"
     s[1]="format ascii 1.0"
     s[2]="element vertex "+ str(len(X))
@@ -112,7 +121,9 @@ Z=[8,6,9,4]
 	f.write(str(X[i])+" ")
 	f.write(str(Y[i])+" ")
 	f.write(str(Z[i])+"\n")
-
+***
+Till here we have append all data including the vertices in the ply file .Now we add the face data in the file
+***
     for vert in tri.simplices:
         f.write("3 "+str(vert[0])+" ")
         f.write(str(vert[1])+" ")
