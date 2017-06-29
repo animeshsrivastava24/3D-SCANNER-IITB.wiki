@@ -22,14 +22,48 @@ matplotlib is a plotting library for the Python programming language and its num
 Pygame is a cross-platform set of Python modules designed for writing video games. It includes computer graphics and sound libraries designed to be used with the Python programming language.Learn [Pygame](https://www.pygame.org/wiki/tutorials)
 ### 7.Python Imaging Library
 Python Imaging Library (abbreviated as PIL) (in newer versions known as Pillow) is a free library for the Python programming language that adds support for opening, manipulating, and saving many different image file formats. It is available for Windows, Mac OS X and Linux. [PIL](http://effbot.org/imagingbook/pil-index.htm)
+### 8.Pyserial
+PySerial is a library which provides support for serial connections ("RS-232") over a variety of different devices. 
+[Pyserial](https://media.readthedocs.org/pdf/pyserial/latest/pyserial.pdf)
 
 ## 3D-SCANNER Design Decisions
 # How Can I Contribute?
+Firstly you need a local fork of the the project, so go ahead and press the "fork" button in GitHub. This will create a copy of the repository in your own GitHub account and you'll see a note that it's been forked underneath the project name:
+***
+yourname/3D-SCANNER
+***
+Now you need a copy locally, so find the "SSH clone URL" in the right hand column and use that to clone locally using a terminal:
+***
+$ git clone git@github.com:yourname/3D-SCANNER.git
+***
+Change into the new project's directory:
 
-    Reporting Bugs
-    Suggesting Enhancements
-    Your First Code Contribution
-    Pull Requests
+$ cd 3D-SCANNER
+
+Finally, in this stage, you need to set up a new remote that points to the original project so that you can grab any changes and bring them into your local copy. Firstly clock on the link to the original repository – it's labeled "Forked from" at the top of the GitHub page. This takes you back to the projects main GitHub page, so you can find the "SSH clone URL" and use it to create the new remote, which we'll call upstream.
+
+$ git remote add upstream git@github.com:zendframework/3D-SCANNER.git
+You now have two remotes for this project on disk:
+
+    origin which points to your GitHub fork of the project. You can read and write to this remote.
+    upstream which points to the main project's GitHub repository. You can only read from this remote.
+### Branch!
+
+The number one rule is to put each piece of work on its own branch. If the project is using git-flow, then it will have both a master and a develop branch.
+For more details follow this link: [beginner'sGuide](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
+
+### Reporting Bugs
+Issues can be used to keep track of bugs, enhancements, or other requests.Any GitHub user can create an issue in a public repository where issues have not been disabled.
+    1.On GitHub, navigate to the main page of the repository.
+    2.Issues tab Under your repository name, click Issues.
+    3.New Issues buttonClick New issue.
+    4.A Sample issue Type a title and description for your issue.
+If you're a project maintainer, you can assign the issue to someone, add it to a project board, associate it with a milestone, or apply a label.
+When you're finished, click Submit new issue.
+
+### Suggesting Enhancements
+### Your First Code Contribution
+### Pull Requests
 # Styleguides
 
     Git Commit Messages
