@@ -1,4 +1,3 @@
-[Open-source project release checklist](http://radek.io/2015/11/23/release-checklist/)
 # What should I know before I get started?
 Refer to the [Readme.md](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/README.md) and the [Software Version Requirement](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/wiki/II.-Software-Version-Requirement)
 
