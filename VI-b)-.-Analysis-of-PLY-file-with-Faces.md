@@ -1,4 +1,7 @@
-The link location is : [PLYwithfaces](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/e470510a2bc3eedaebbbbbdd4840e05c840e7b1e/Miscellanous%20Applications/PLYwithFaces.py)
+The link location is : [PLYwithfaces](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/e470510a2bc3eedaebbbbbdd4840e05c840e7b1e/Miscellanous%20Applications/PLYwithFaces.py).
+We have used **Delaunay triangulation**-The Delaunay triangulation is a subdivision of a set of points into a non-overlapping set of triangles, such that no point is inside the circumcircle of any triangle. In practice, such triangulations tend to avoid triangles with small angles.Delaunay triangulation can be computed using scipy.spatial.
+***
+[Difference between Matlab delaunayn and Scipy Delaunay](https://stackoverflow.com/questions/36604172/difference-between-matlab-delaunayn-and-scipy-delaunay)
 ***
 Import the necessary packages
 
@@ -17,7 +20,11 @@ link 👍 https://matplotlib.org/api/tri_api.html Unstructured triangular grid f
 
 
     from scipy.spatial import Delaunay
-https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.spatial.Delaunay.html
+https://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.spatial.Delaunay.html, the general syntax is  
+`class scipy.spatial.Delaunay(points, furthest_site=False, incremental=False, qhull_options=None)` so we imported Delaunay from scipy.spatial. The `points : ndarray of floats, shape (npoints, ndim)` , 
+
+    Coordinates of points to triangulate
+
 
     fig = plt.figure()
     ax = fig.add_subplot(111, projection='3d')
@@ -103,7 +110,11 @@ Make numpy arrat for X Y and Z co-ordinates
 ***
 A useful link - https://stackoverflow.com/questions/39741163/delaunay-triangulation-of-point-cloud
 ***
+`use of np.array.T` Same as self.transpose(), except that self is returned if self.ndim < 2.
+https://docs.scipy.org/doc/scipy/reference/tutorial/spatial.html
+***
     tri = Delaunay(np.array([u,v]).T)
+***
     num=len(tri.simplices)
 ***
     s[0]="ply"
