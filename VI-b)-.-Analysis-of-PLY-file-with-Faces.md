@@ -137,6 +137,8 @@ the type of tri.simplices is <type 'numpy.ndarray'>
 ***
 Till here we have append all data including the vertices in the ply file .Now we add the face data in the file
 ***
+tri.simplices is a numpy array and returns numpy array containing coordinate of faces,so now we traverse each face coordinate using vert and then add 3 in front of it and then write the coordinate forming a triangular face
+***
     for vert in tri.simplices:
         f.write("3 "+str(vert[0])+" ")
         f.write(str(vert[1])+" ")
