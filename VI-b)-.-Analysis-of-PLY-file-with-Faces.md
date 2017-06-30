@@ -143,3 +143,12 @@ tri.simplices is a numpy array and returns numpy array containing coordinate of 
         f.write("3 "+str(vert[0])+" ")
         f.write(str(vert[1])+" ")
         f.write(str(vert[2])+"\n")
+     fig = plt.figure()
+     ax = fig.gca(projection='3d')
+
+     ax.plot_trisurf(X, Y, Z, linewidth=0.2, antialiased=True)
+
+     plt.show()
+***
+Then we use [trisurf](https://plot.ly/python/trisurf/) to plot it.
+
