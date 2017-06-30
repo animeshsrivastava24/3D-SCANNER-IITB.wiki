@@ -1,7 +1,7 @@
 [Open-source project release checklist](http://radek.io/2015/11/23/release-checklist/)
 # What should I know before I get started?
 Refer to the [Readme.md](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/README.md) and the [Software Version Requirement](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/wiki/II.-Software-Version-Requirement)
-## 3D-SCANNER Design Decisions
+
 # How Can I Contribute?
 Firstly you need a local fork of the the project, so go ahead and press the "fork" button in GitHub. This will create a copy of the repository in your own GitHub account and you'll see a note that it's been forked underneath the project name:
 ***
