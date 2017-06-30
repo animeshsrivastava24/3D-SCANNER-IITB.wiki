@@ -114,8 +114,10 @@ A useful link - https://stackoverflow.com/questions/39741163/delaunay-triangulat
 https://docs.scipy.org/doc/scipy/reference/tutorial/spatial.html
 ***
     tri = Delaunay(np.array([u,v]).T)
+the type of tri is <class 'scipy.spatial.qhull.Delaunay'>
 ***
     num=len(tri.simplices)
+the type of tri.simplices is <type 'numpy.ndarray'>  
 ***
     s[0]="ply"
     s[1]="format ascii 1.0"
