@@ -1,4 +1,4 @@
-The below versions of basic softwares version requirement-
+Software requirements are as follows:
   
   ### 2.1 Python 2.7
       Python is chosen as the default language for writing all the programs throughout the project. The version used by the developers is 2.7.6
@@ -7,8 +7,8 @@ The below versions of basic softwares version requirement-
       PyOpenGL is the most common cross platform Python binding to OpenGL and related APIs. The binding is created using the standard ctypes library, and is provided under an extremely liberal BSD-style Open-Source license.
       Src: http://pyopengl.sourceforge.net/
       
-  ### 2.3 OpenCV 3.2.0
-      OpenCV (Open Source Computer Vision Library) is released under a BSD license and hence it’s free for both academic     and commercial use. Written in optimized C/C++, the library can take advantage of multi-core processing.
+  ### 2.3 OpenCV (Python based) 3.2.0
+      OpenCV (Open Source Computer Vision Library) is released under a BSD license and hence it’s free for both academic     and commercial use. Written in optimized C/C++ and Python, the library can take advantage of multi-core processing.
       Src: http://opencv.org/
  
   ### 2.4 Numpy 
@@ -34,6 +34,6 @@ The below versions of basic softwares version requirement-
       
   ### 2.9 Pyserial 
       Python Serial Port Extension package
-      Since a MicroController was used, this package was used for serial communications.
+      Since a Micro controller is being used, this package is being used for serial communications.
       Src: https://pypi.python.org/pypi/pyserial
   ### 2.10 Ubuntu 14.04
