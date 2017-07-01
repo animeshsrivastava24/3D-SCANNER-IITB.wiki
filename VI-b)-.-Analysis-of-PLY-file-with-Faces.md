@@ -1,7 +1,6 @@
 The link location is : [PLYwithfaces](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/e470510a2bc3eedaebbbbbdd4840e05c840e7b1e/Miscellanous%20Applications/PLYwithFaces.py).
 We have used **Delaunay triangulation**-The Delaunay triangulation is a subdivision of a set of points into a non-overlapping set of triangles, such that no point is inside the circumcircle of any triangle. In practice, such triangulations tend to avoid triangles with small angles.Delaunay triangulation can be computed using scipy.spatial.
 ***
-[Difference between Matlab delaunayn and Scipy Delaunay](https://stackoverflow.com/questions/36604172/difference-between-matlab-delaunayn-and-scipy-delaunay)
 ***
 Import the necessary packages
 
