@@ -1,4 +1,6 @@
 Software (GUI interface):
+![](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/All_Screenshots/edit%20window.png)
+![](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/All_Screenshots/main%20window.png)
 
 Menus and Submenus:
 1. File Menu:
@@ -31,3 +33,7 @@ Widgets in the Main Window:
 	Set the RGB values by manually entering the values between 0-255 as per requirement and click on the “Set RGB values” button to apply the changes.		
 5. Progress bar:
 	The progress bar indicates the current progress in accordance with the rotation of the Stepper motor that rotates the turn table. The process can also be stopped/aborted in the middle by pressing the “Stop Capturing” button.
+***
+Demonstration:
+![](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/All_Screenshots/Screenshot%20from%202017-06-28%2001_38_13.png)
+![](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/All_Screenshots/Screenshot%20from%202017-06-28%2001_33_57.png)
