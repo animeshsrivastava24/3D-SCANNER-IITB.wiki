@@ -1,4 +1,4 @@
-1. 3Dloader.tar.gz
+# 1. 3Dloader.tar.gz
 ***
 Description of Code File:
 1.Open binary/ASCII STL, Wavefront OBJ, ASCII OFF, binary/ASCII PLY, XAML format files'''
@@ -51,9 +51,47 @@ Now give the newpath to trimesh.load after correction of the bug in trimesh,
     mesh.show()
 
     os.remove(newpath) # the temporary file is removed
+# 2.Coordinates to PLY
+Explanation of Code Build to Generate a .ply file from X ,Y and Z coordinate of a Point
+***
+     import numpy as np
+     f=open("coord.ply","w+")
+the w+ flag is used :+1:  Open for reading and writing.  The file is created if it does not exist, otherwise it is truncated.  The stream is positioned at the beginning of the file.
+     s=[]
+Initialize an empty list, and we are going to create 8 lines in a .ply general file , so make it's 8 elements as 0
+***
+     for i in range(9):
+     s.append("0")
+     #We have assumed X,Y,Z data from ourselves to show a creation
+     X=[1,2,3,4]
+     Y=[5,3,9,6]
+     Z=[8,6,9,4]
+     s[0]="ply"
+     s[1]="format ascii 1.0"
+     s[2]="element vertex "+ str(len(X))
+     s[3]="property float32 x"
+     s[4]="property float32 y"
+     s[5]="property float32 z"
+     s[6]="element face 0"
+     s[7]="property list uint8 int32 vertex_indices"
+     s[8]="end_header"
+***
+    #Writing the format of a .ply file into "coord.ply" file 
+    for i in range(len(s)):
+    f.write(s[i]+"\n")
+***
+    #Adding to .ply file from the coordinates in the list X,Y,Z respectively	
+    for i in range(len(X)):
+    f.write(str(X[i])+" ")
+    f.write(str(Y[i])+" ")
+    f.write(str(Z[i])+"\n")
+
+Src :+1: https://en.wikipedia.org/wiki/PLY_(file_format) 
+A Save.ply file is made in main directory with the link [SavePLY.py](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/master/SavePLY.py)
+in which a function is created to write X,Y,Z coordinate to the final .ply file
 
 
-# 4.PLYwithFaces.py
+# 3.PLYwithFaces.py
 The link location is : [PLYwithfaces](https://github.com/animeshsrivastava24/3D-SCANNER-IITB/blob/e470510a2bc3eedaebbbbbdd4840e05c840e7b1e/Miscellanous%20Applications/PLYwithFaces.py).
 We have used **Delaunay triangulation**-The Delaunay triangulation is a subdivision of a set of points into a non-overlapping set of triangles, such that no point is inside the circumcircle of any triangle. In practice, such triangulations tend to avoid triangles with small angles.Delaunay triangulation can be computed using scipy.spatial.
 ***
@@ -158,7 +196,7 @@ Y=[5,3,9,6]
 Z=[8,6,9,4]
 '''
 ***
-Make numpy arrat for X Y and Z co-ordinates
+Make numpy array for X Y and Z co-ordinates
 ***
     u=np.array(X)
     v=np.array(Y)
@@ -252,7 +290,7 @@ Then we use [trisurf](https://plot.ly/python/trisurf/) to plot it.
     cv2.destroyAllWindows()
     cap.release()
 ***
-# 5.
+# 5.Read_Plot_Single_Frame.py
 '''This code is a part of the 3D Scanner project'''
 '''Developed by team SAAS'''
 '''Ekalavya 2017'''
@@ -288,4 +326,19 @@ Then we use [trisurf](https://plot.ly/python/trisurf/) to plot it.
 #make a scatter plot
     surf=ax.scatter(X,Y,Z)
     plt.show()
+# 6.edge_and_contour.tar.gz
+    import numpy as np
+    import cv2
+    im = cv2.imread('rectangle_canny.png')
+    imgray = cv2.cvtColor(im,cv2.COLOR_BGR2GRAY)
+    ret,thresh = cv2.threshold(imgray,127,255,0)
+    image, contours, hierarchy = cv2.findContours(thresh,cv2.RETR_TREE,cv2.CHAIN_APPROX_SIMPLE)
+#We want to know no. of boundary points stored.Since contour is a pyhton list containing boundary points as its element.
+***
+   print contours
+   cnt = contours[0]
+   pni=cv2.drawContours(img, [cnt], 0, (0,255,0), 3)
+   cv2.imshow("pni",pni)
+   cv2.waitKey(0)
+   cv2.destroyAllWindows()
 
