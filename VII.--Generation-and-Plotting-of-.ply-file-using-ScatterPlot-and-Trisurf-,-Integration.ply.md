@@ -161,11 +161,14 @@ Now we visualize Radius and theta as a 2D array , i denote each line and j denot
 		X1=[]
 		Y1=[]
 		Z1=[]
-		for i in range(len(finalR)):
+    for i in range(len(finalR)):
 			self.X1.append(finalR[i] * np.sin(finaltheta[i]) * np.cos(finalphi[i])) #final x coordinate of the point is calculated for plotting
 			self.Y1.append(finalR[i] * np.sin(finaltheta[i]) * np.sin(finalphi[i])) #final y coordinate of the point for plotting
 			self.Z1.append(finalR[i] * np.cos(finaltheta[i])) #final z coordinate of the point for plotting
 ***
+    SavePLY.SavePLY(self.X1,self.Y1,self.Z1)
+***
+Called the module SavePLY and use it's function SavePLY
 Created a function to plot the X1 Y1 and Z1 using trisurf
 ***
     def PlotTrisurf(self):	#function for plotting the Surface Plot
