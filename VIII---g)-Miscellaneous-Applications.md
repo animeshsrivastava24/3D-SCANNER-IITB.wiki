@@ -1,8 +1,8 @@
 1. 3Dloader.tar.gz
+***
 Description of Code File:
-'''Open binary/ASCII STL, Wavefront OBJ, ASCII OFF, binary/ASCII PLY, XAML format files'''
-'''Please donot use 'uint', 'uint8' and 'uint16' formats in the point cloud files'''
-'''Team SAAS, Ekalavya 2017'''
+1.Open binary/ASCII STL, Wavefront OBJ, ASCII OFF, binary/ASCII PLY, XAML format files'''
+2.Please donot use 'uint', 'uint8' and 'uint16' formats in the point cloud files'''
 ***
 #import the necessary packages
     import numpy as np  
