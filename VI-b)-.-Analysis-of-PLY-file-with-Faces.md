@@ -150,5 +150,6 @@ tri.simplices is a numpy array and returns numpy array containing coordinate of 
 
      plt.show()
 ***
-Then we use [trisurf](https://plot.ly/python/trisurf/) to plot it.
+Trisurf() has been used in the codes in order to generate the Surface plot of the .ply file obtained (without faces). This function used Delaunay Triangulation internally and generates a Trisurf.
+Trisurf generates faces contrary to the process involved in explicit Delaunay Triangulation technique as explained earlier.So Trisurf can be used directly skipping explicit Delaunay Triangulation method. On the contrary 3D scatter plot requires only vertices and not faces. 
 
