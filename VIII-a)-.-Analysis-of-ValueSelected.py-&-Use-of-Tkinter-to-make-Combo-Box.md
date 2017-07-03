@@ -27,7 +27,7 @@ import Image, ImageTk
 from Root import * #local package
 from Main import * #local package
 
-
+ComboBox Class is defined
 class ComboBox():
 	
 	def __init__(self,x,y,Boards): #constructor of the class ComboBox		
@@ -36,10 +36,12 @@ class ComboBox():
 		self.Dict=y
 		self.Boards=Boards
 		self.d=0
-		
+	
 	def ValueSelected(self): #callback function which is called when the button in the combobox is clicked
-		
+A temporary string is defined self.z1.get() it is used to get value of whatever is selected
+self.z1.get() it will contain Logitech and TempString will contain Video1
 		TempString=self.Dict[self.z1.get()] #value of the selection is stored in a temporary string variable
+1 is covnerted to int
 		self.d=int(TempString[5:6]) #slicing operation is done to extract the VideoDeviceNumber
 		self.b=self.z2.get() #value of the arduino selected is stored in self.b
 		self.window1.quit()	 #the combobox window is made inactive 
@@ -47,12 +49,13 @@ class ComboBox():
 		
 				
 	def CreateComboBox(self):
-		
+Windows is created		
 		self.window1=Tk()  #A window is created
 		self.window1.geometry("270x100") #specify the width and height of the window
 		self.window1.title("Select Webcam")  #title of the window is declared here
-		
+A tk variable is initialized it contains the different parameters of the Window tk widgets,StringVar class is imported from Tkinter,	
 		self.z1= StringVar(self.window1) #object of StringVar() class that will store the value selected from combo box
+z1 will contain the first element as self.names[0]
 		self.z1.set(self.Names[0]) #the first variable is set as default variable
 		self.w1 =OptionMenu(self.window1,self.z1,*self.Names) #an OptionMenu tk widget is created that will display elements of self.names
 		self.w1.pack()#OptionMenu is packed inside the window created
