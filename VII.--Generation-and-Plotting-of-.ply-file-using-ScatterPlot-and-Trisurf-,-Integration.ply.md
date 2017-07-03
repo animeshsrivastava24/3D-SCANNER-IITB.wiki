@@ -46,6 +46,9 @@ The explanation of code is given below
     self.Radius=[] #This will contain value of all the Radius
     self.theta=[] #This will contain all the values of theta
     self.phi=[] #This will contain the phi values of all the points,Phi is determined by the rotation of our object
+    self.X1=[]#This will contain final X coordinates
+    self.Y1=[]
+    self.Z1=[]
 ***
 Now after initializing the instance of the class, we define other functions as-
 ***
@@ -60,9 +63,9 @@ The method chdir() changes the current working directory to the given path.It re
 ***
 Now we enter the folder containing all the files.
 ***
-    for i in range(0,256):
+    for i in range(0,48):
 Run the for loop to visit each .txt file.
-Now the .txt files are from 0.txt to 255.txt.So i is converted to string concatenated with .txt extension,now use of flag r, it Opens text file for reading.  The stream is positioned at the beginning of the file.
+Now the .txt files are from 0.txt to 47.txt.So i is converted to string concatenated with .txt extension,now use of flag r, it Opens text file for reading.  The stream is positioned at the beginning of the file.
 ***
 *** Description of Files (0.txt to 255.txt) that are generated-***
 It has two sections one part showing the x-values of all the points captured in a particular frame, and the other showing the y-values respectively.
@@ -110,7 +113,7 @@ A.No, we cannot ,because formula for phi is arctan(y/x), so if we try to convert
     th=[] #this will contains the values of all the theta for a single frame
 ***
 We are in a for loop and considering each file,now each Xcoordinate and Ycoordinate is a list containing all points.Now  conversion is shown here-
-[Conversion](https://wikimedia.org/api/rest_v1/media/math/render/svg/d93ebb804a548a5bbebd33f3bb330c65ae461cff).Take Xcoordinate each element, use the corresponding Ycoordinate element and find R ,so we use for loop for traversing and then store it as element in R list
+[Conversion](https://wikimedia.org/api/rest_v1/media/math/render/svg/d93ebb804a548a5bbebd33f3bb330c65ae461cff).Take Xcoordinate each element, use the corresponding Ycoordinate element and find R ,so we use for loop for traversing and then store it as element in R list, # formula for calculating the value or R
 *** 
     for i in range(len(Xcoordinate)):
     R.append(math.sqrt(float(Xcoordinate[i])**2+float(Ycoordinate[i])**2))
@@ -133,8 +136,8 @@ Also value is appended in the phi list per frame.
 360 degree is convered in 256 step, each step traverses angle 360/256 degree, now convert it into radian.
 ((360/256)*pi)/180.
 ***
-    for k in range(256):
-    self.phi.append((0.02454)*k)
+    for k in range(48):
+    self.phi.append((0.1308)*k)
 			
     print self.phi
 ***
@@ -159,18 +162,22 @@ Now we visualize Radius and theta as a 2D array , i denote each line and j denot
 		Y1=[]
 		Z1=[]
 		for i in range(len(finalR)):
-			X1.append(finalR[i] * np.sin(finaltheta[i]) * np.cos(finalphi[i])) #final x coordinate of the point is calculated for plotting
-			Y1.append(finalR[i] * np.sin(finaltheta[i]) * np.sin(finalphi[i])) #final y coordinate of the point for plotting
-			Z1.append(finalR[i] * np.cos(finaltheta[i])) #final z coordinate of the point for plotting
-		
-		
+			self.X1.append(finalR[i] * np.sin(finaltheta[i]) * np.cos(finalphi[i])) #final x coordinate of the point is calculated for plotting
+			self.Y1.append(finalR[i] * np.sin(finaltheta[i]) * np.sin(finalphi[i])) #final y coordinate of the point for plotting
+			self.Z1.append(finalR[i] * np.cos(finaltheta[i])) #final z coordinate of the point for plotting
+***
+Created a function to plot the X1 Y1 and Z1 using trisurf
+***
+    def PlotTrisurf(self):	#function for plotting the Surface Plot
 		fig = plt.figure()
 		ax = fig.add_subplot(111, projection='3d')
-		SavePLY.SavePLY(X1,Y1,Z1)
-		ax.scatter(X1, Y1, Z1)
-		plt.show()
-		
-
+		ax.plot_trisurf(self.X1, self.Y1, self.Z1)
+		plt.show()		
+   def PlotScatter(self):	#function for plotting the Scatter Plot
+ 		fig = plt.figure()
+ 		ax = fig.add_subplot(111, projection='3d')
+          	ax.scatter(self.X1, self.Y1, self.Z1)
+ 		plt.show()
 '''This code is a part of the 3D Scanner project'''
 '''Developed by team SAAS'''
 '''Ekalavya 2017'''
