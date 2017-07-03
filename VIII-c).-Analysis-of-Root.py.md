@@ -55,33 +55,44 @@ ScannedObject instance is created using Integration class from Integration Modul
 Readfile function imports data from all the captured 48 frames text file and append them ,and provide spherical to cartesian conversion and finally creates x , Y and Z co-ordinate 
 		ScannedObject.ReadFile('./'+x)
 		ScannedObject.Plot3D()
-
-class Root(): #A class called Root is defined
-	
-	w,h=800,600 #local variables w(width) and h(height) are specified
+***
+     class Root(): #A class called Root is defined
+local variables w(width) and h(height) are specified for the frame	
+    w,h=800,600 #
 	
 	def __init__(self,x,y,z,a,n): #constructor of the class
 		#values are assigned to the instance variables
+VideoDevicenumber(list) is the index of the camera device for integrated cam its 0
 		self.VideoDeviceNumber=x
+Names (list) it contains names of camera device 
 		self.Names=y
+Dict(Dicitonary) contains key:value pair in the form Names:VideoDevicenumber 
 		self.Dict=z
+Board(list) contains Arduino Devices list
 		self.Boards=a
+BoardNumber(int) is used to select one device out of multiple connected devices contained in list self.Boards
 		self.BoardNumber=n
+Tkinter Window root is initialized
 		self.root = tk.Tk()
+FlagValue decides whether the .png and .txt files are  saved or not, during scanning FlagValue is 1
 		self.FlagValue=0
+FrameCount is a counter variable
 		self.FrameCount=0
+X and Y empty list are initialized , they contain X and Y co-ordinates of the current frame
 		self.X=[]
 		self.Y=[]
+RGB low and up ranges are defined for extraction of white and red contours from the captured frame
 		self.redlow=240
 		self.redup=255
 		self.greenlow=150
 		self.greenup=255
 		self.bluelow=150
 		self.blueup=255
-
+setDeviceNumber is used to set the Value of self.VideoDeviceNumber, When the user want to change the Camera Device,the user can choose from the Edit Menu ,this function changes the value of the self.VideoDeviceNumber. 
 	def setDeviceNumber(self,x): #callback function to set the VideoDeviceNumber 
 		self.VideoDeviceNumber=x
-		
+
+
 	def func(self): #callback function when 'Settings' is selected
 		self.cap.release() #camera is made inactive
 		obj=ValueSelected.ComboBox(self.Names,self.Dict,self.Boards) #a combobox object is created 
@@ -90,6 +101,7 @@ class Root(): #A class called Root is defined
 		self.BoardNumber = obj.b #Arduino's BoardNumber is assigned
 		print "Opening Device Number:", self.VideoDeviceNumber #Prints a message about the selection of the camera by the user
 		self.CreateMainWindow() #The mainwindow is created again
+
 	
 	def ProgressbarWindow(self):
 		
@@ -99,27 +111,28 @@ class Root(): #A class called Root is defined
 		self.progressbar = ttk.Progressbar(self.root, variable=self.ProgressVar, maximum=48)
 		self.progressbar.pack()
 
-	
-	def Capture(self): #callback function to start the rotation of the stepper motor and save the .png files and coordinates in .txt files
+callback function to start the rotation of the stepper motor and save the .png files and coordinates in .txt files, restrat the process	
+	def Capture(self): 
 		
 		self.FlagValue=1 #FlagValue is a flag that is turned 0 to stop the stepper and the saving of images and 1 to start
 		self.FrameCount=0 #It is a counter variable used to count the number of frames captured
 		self.FolderName=strftime("%Y-%m-%d_%H:%M:%S", gmtime()) #string to store the folder name "<CurrentDate CurrentTime>"
+A folder is created using data of date and time of current scan, made in directory
 		os.mkdir('./'+self.FolderName) #creates a folder in the local directory
 		os.chdir('./'+self.FolderName) #changes the directory to the created directory
+Progessbar is called when scanning starts
 		self.ProgressbarWindow()
 		
 	
 	def StopCapture(self):
 		self.FlagValue=0 # makes the flag value to 0 to stop the capturing of frames
 		self.FrameCount=0
+The directory is changes to prevent nested folder formation
 		os.chdir('../')
+pack_forget removes progressbar after scanning is stopped
 		self.progressbar.pack_forget()
 		self.TheLabel.pack_forget()
 			
-	def thread2(self):
-		self.th2=threading.Thread(target=self.Capture) #a thread is initiated to call the self.Capture() function
-		self.th2.start() #the thread is started
 	
 	def plot(self):
 		#some local variables are created
@@ -129,6 +142,7 @@ class Root(): #A class called Root is defined
 		temp=[]
 		towrite=[]
 		#the under written functions are for extracting the coordinates from numpy.ndarray datatype
+self.c is a list of contours extarcted from the image.
 		for i in range(len(self.c)):
 			temp1.append(self.c[i][0])
 		for i in range(len(temp1)):
@@ -137,7 +151,7 @@ class Root(): #A class called Root is defined
 			a=(str(i[0]).split('['))[1].split(']')[0] #Extract the information between two square brackets
 			towrite.append(a)
 		
-		#A file is opened to write the coordinates of the contour
+A file is opened to write the coordinates of the contour 
 		f=open(str(self.FrameCount)+".txt", 'w') 
 		for i in towrite:
 			i=str(i)
@@ -199,6 +213,7 @@ class Root(): #A class called Root is defined
 		
 		#variables to set the lower and the upper values of RGB are initialised
 		self.rlow=tk.StringVar(self.root)
+self.rlow.set is used to set the default value defined before
 		self.rlow.set(self.redlow)
 		self.entry_rlow=tk.Entry(self.root, textvariable=self.rlow)
 		self.entry_rlow.pack()
@@ -224,7 +239,7 @@ class Root(): #A class called Root is defined
 		self.entry_bhigh.pack()
 		self.SetButton=tk.Button(self.root, text="Set RGB Values", command=self.SetRGBValues) #Button is created 
 		self.SetButton.pack() #Button is packed in left side
-		
+The below code tells pygame window to embed in the Tkinter Frame
 		os.environ['SDL_WINDOWID'] = str(self.embed.winfo_id())# Tell pygame's SDL window which window ID to use
 		self.root.update() #the window is updated
 		pg.display.init()# Usual pygame initialization
@@ -253,6 +268,7 @@ class Root(): #A class called Root is defined
 				self.c=self.cnts[i]
 				cv2.drawContours(self.output_img, [self.c], -1, (0, 255, 255), 2) #Draw all the contours with a red background
 				if (self.FlagValue==1):
+plot function is used to make txt files of each frame
 						self.plot()	
 			self.im=ShowBmp(self.output_img) #process the output_img with OpenGL functions defined inside ShowBmp
 			wall(self.im) #create the wall to be displayed in pygame
@@ -265,6 +281,7 @@ class Root(): #A class called Root is defined
 				self.ProgressVar.set(self.FrameCount)
 				self.root.update_idletasks()
 				time.sleep(0.3) #pause the code for 200ms
+Serial available working
 				if ser.inWaiting():
 					BytesAvailable=ser.inWaiting()
 					SerialReadData=ser.read(BytesAvailable)
