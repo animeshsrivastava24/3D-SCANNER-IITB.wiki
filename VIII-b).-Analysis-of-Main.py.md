@@ -1,17 +1,15 @@
-import os
-import v4l2
-import fcntl
-from ValueSelected import * #local package
-from ShowBmp import * #local package
-from About import * #local package
-from Root import * #local package
-
-AboutText = """
-This is a software for taking the 3D Scan of an object
-Developed by Team SAAS, Ekalavya 2017, IITB"""
-
-
-def RefreshCamList(): #Function to refresh the list of available Webcams and Arduinoes
+    import os
+    import v4l2
+    import fcntl
+    from ValueSelected import * #local package
+    from ShowBmp import * #local package
+    from About import * #local package
+    from Root import * #local package
+***
+An empty string is initialized
+***
+    AboutText = ""
+    def RefreshCamList(): #Function to refresh the list of available Webcams and Arduinoes
 	#Some local empty lists are initialised
 	CamList=[]
 	AddressList=[]
