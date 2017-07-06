@@ -92,26 +92,31 @@ setDeviceNumber is used to set the Value of self.VideoDeviceNumber, When the use
 	def setDeviceNumber(self,x): #callback function to set the VideoDeviceNumber 
 		self.VideoDeviceNumber=x
 
-
-	def func(self): #callback function when 'Settings' is selected
-		self.cap.release() #camera is made inactive
-		obj=ValueSelected.ComboBox(self.Names,self.Dict,self.Boards) #a combobox object is created 
+Callback function when 'Settings' is selected
+	def func(self):
+ The Camera is made inactive using cap.release
+		self.cap.release()
+From Valueselected.py Combobox is called and a object is created, self.Names,self.Dict and self.Boards are passed as arguments
+		obj=ValueSelected.ComboBox(self.Names,self.Dict,self.Boards) #a combobox object is created
+And thus Combobox is created 
 		obj.CreateComboBox()#combobox is created
+Refer to Valueselected to find that .d returns VideoDeviceNumber
 		self.VideoDeviceNumber = obj.d #VideoDeviceNumber is assigned
 		self.BoardNumber = obj.b #Arduino's BoardNumber is assigned
 		print "Opening Device Number:", self.VideoDeviceNumber #Prints a message about the selection of the camera by the user
 		self.CreateMainWindow() #The mainwindow is created again
 
-	
+A progress bar function is defined that has no arguments	
 	def ProgressbarWindow(self):
-		
+A tk.DoubleVar is defined		
 		self.ProgressVar = tk.DoubleVar() #here you have ints but when calc. %'s usually floats
 		self.TheLabel = tk.Label(self.root, text="Percentage completed")
 		self.TheLabel.pack()
+The maximum limit of progressbar is defined as 48 as no. of frames is 48
 		self.progressbar = ttk.Progressbar(self.root, variable=self.ProgressVar, maximum=48)
 		self.progressbar.pack()
 
-callback function to start the rotation of the stepper motor and save the .png files and coordinates in .txt files, restrat the process	
+Capture is the callback function to start the rotation of the stepper motor and save the .png files and coordinates in .txt files, restrat the process	
 	def Capture(self): 
 		
 		self.FlagValue=1 #FlagValue is a flag that is turned 0 to stop the stepper and the saving of images and 1 to start
@@ -119,7 +124,8 @@ callback function to start the rotation of the stepper motor and save the .png f
 		self.FolderName=strftime("%Y-%m-%d_%H:%M:%S", gmtime()) #string to store the folder name "<CurrentDate CurrentTime>"
 A folder is created using data of date and time of current scan, made in directory
 		os.mkdir('./'+self.FolderName) #creates a folder in the local directory
-		os.chdir('./'+self.FolderName) #changes the directory to the created directory
+		os.chdir('./'+self.FolderName) 
+Changes the directory to the created directory so to avoid nested folder creation
 Progessbar is called when scanning starts
 		self.ProgressbarWindow()
 		
@@ -141,12 +147,22 @@ pack_forget removes progressbar after scanning is stopped
 		temp1=[]
 		temp=[]
 		towrite=[]
-		#the under written functions are for extracting the coordinates from numpy.ndarray datatype
-self.c is a list of contours extarcted from the image.
+The under written functions are for extracting the coordinates from file Contour numpy.ndarray datatype
+self.c is a list of contours extarcted from the image(It's defined below in a fucntion)
+Now c contains a no. of numpy array as 
+[[x,x,x,x,x][y,y,y,y]]
+[[x,x,x,x,x][y,y,y,y]]
+.
+.
+.
+So to find x and y , go to first element of each numpy array and put it in temp1
 		for i in range(len(self.c)):
 			temp1.append(self.c[i][0])
+Now traverse temp1 and typecast it to string after splitting and separating it
 		for i in range(len(temp1)):
+Append the data to temp
 			temp.append(str(temp1[i]).split(','))
+Now extract the information between [    ] and append to towrite
 		for i in temp:
 			a=(str(i[0]).split('['))[1].split(']')[0] #Extract the information between two square brackets
 			towrite.append(a)
@@ -154,6 +170,8 @@ self.c is a list of contours extarcted from the image.
 A file is opened to write the coordinates of the contour 
 		f=open(str(self.FrameCount)+".txt", 'w') 
 		for i in towrite:
+The no. that are extracted can be for example: if this denotes -> space
+100,->99,->->4 spaces can be present in between so we reduced the spaces if present
 			i=str(i)
 			i=i.strip()
 			i=i.replace('   ',' ')
@@ -165,7 +183,8 @@ A file is opened to write the coordinates of the contour
 		f.write(str(self.X)+'\n\n')
 		f.write(str(self.Y)+'\n\n')
 		f.close()
-	
+and wrote the data in a file and closed it	
+The values that were defined above were called in the function below
 	def SetRGBValues(self): #function to set the RGB values in the variables
 		self.redlow=int(self.rlow.get())
 		self.redup=int(self.rup.get())
@@ -173,7 +192,7 @@ A file is opened to write the coordinates of the contour
 		self.greenup=int(self.gup.get())
 		self.bluelow=int(self.blow.get())
 		self.blueup=int(self.bhigh.get())
-		
+From Integration function a function is called
 	def PlotPointCloud(self): #callback function to plot the point cloud
 		ScannedObject=Integration.Integration()
 		ScannedObject.ReadFile('./')
